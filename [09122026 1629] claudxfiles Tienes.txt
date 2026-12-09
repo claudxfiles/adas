@@ -1,16 +1,1 @@
-Hola Naty:
-
-Como conversamos, te escribo para pedirte apoyo con el último paso para cerrar la OY AP224085 de Riesgo Operacional.
-
-En su correo de hoy, Claudio Carrasco pide como evidencia de cierre la baja definitiva del RDS rdssql-prd-peopleanalytics-01 (cuenta prd-PeopleAnalytics). De nuestro lado ya está todo listo: Ciberseguridad eliminó los accesos nominativos al servidor, la información está migrada a Data Mesh y respaldada en S3, Nico está gestionando el VB de Sebastián como owner, y la instancia tiene un respaldo completo en AWS Backup desde el 4 de diciembre, con retención de 180 días.
-
-La eliminación está solicitada a CloudOps en el ticket COI-1358, con Fast Track aprobado en AI-11976 y los vistos buenos del negocio adjuntos. Sin embargo, el ticket está en bloqueo de ejecución: Francely indica que no tiene permisos para eliminar recursos y sugiere pedir una excepción a Francisco Rojas o a Teresa, y Yefrey señala que depende de una directriz de permisos que viene de Brasil, aún sin definir ni con fecha.
-
-Como esto escapa a lo que podemos resolver desde la célula, te agradecería ayudarnos a verlo con la jefatura de CloudOps, ya sea para conseguir una excepción para esta eliminación o al menos una fecha comprometida que podamos informar a Riesgo.
-
-Te adjunto el correo de Riesgo Operacional, los vistos buenos del negocio para la baja y los pantallazos de las conversaciones con Francely y Yefrey.
-
-Muchas gracias!
-
-Saludos,
-Claudio Alcamán
+Hola Erickson, ¿cómo estás? Francisco Palominos me indicó que te pidiera crear un Jira para presentar en el próximo CPP la eliminación del RDS departamental de People Analytics (rdssql-prd-peopleanalytics-01, cuenta prd-PeopleAnalytics). Es requisito para cerrar la OY AP224085 de Riesgo Operacional. Ya tenemos los VB del negocio, el respaldo en AWS Backup y el ticket COI-1358 con CloudOps, que no pudo ejecutarlo por permisos. ¿Qué información necesitas de mi parte?
