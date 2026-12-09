@@ -1,0 +1,23 @@
+[09/12/2026 16:29] claudxfiles: Tienes razón en el fondo: borrar un RDS es tarea de CloudOps y Francely debería haberlo escalado ella. Pero en el chat ya no vas a ganar nada, y queda por escrito. Mejor llévalo a un canal formal: ella misma te dio el camino, una excepción con Francisco Rojas y Teresa, que además ya aprobaron el Fast Track.
+
+Correo a Francisco Rojas y Teresa Martínez, con copia a Nico, Yefrey y Francely:
+
+Estimados Francisco y Teresa, buenas tardes:
+
+Les escribo por la baja del RDS rdssql-prd-peopleanalytics-01 (cuenta prd-PeopleAnalytics), requisito para cerrar la OY AP224085 de Riesgo Operacional. El cambio cuenta con su aprobación Fast Track (AI-11976), los vistos buenos del negocio y un respaldo completo en AWS Backup desde el 4 de diciembre. Sin embargo, el ticket COI-1358 está en bloqueo de ejecución porque hoy CloudOps no tiene permisos para eliminar recursos, a la espera de una directriz corporativa que aún se está definiendo.
+
+Para no dejar abierta la OY, les pido su apoyo para gestionar una excepción que permita ejecutar esta eliminación puntual, o que nos indiquen qué equipo puede realizarla y en qué plazo.
+
+Saludos,
+Claudio Alcamán
+
+A Francely puedes cerrarle con algo neutro: "Ok, lo escalo con Francisco y Teresa, gracias".
+[09/12/2026 16:29] claudxfiles: Para Naty, por Teams directo y sin copias (como habíamos quedado para escalar):
+
+Hola Naty, ¿cómo estás? Te escribo para pedirte apoyo con un bloqueo en el cierre de la OY AP224085 de Riesgo Operacional. Ya tenemos todo listo de nuestro lado: los accesos nominativos al RDS fueron eliminados por Ciberseguridad, la información está migrada a Data Mesh y respaldada en S3, Nico está consiguiendo el VB de Seba, y la instancia tiene un respaldo completo en AWS Backup desde el 4 de diciembre.
+
+Lo único que falta es eliminar el RDS rdssql-prd-peopleanalytics-01, y ahí estamos detenidos: el ticket COI-1358 está en bloqueo de ejecución porque CloudOps hoy no tiene permisos para borrar recursos, por una directriz que viene de Brasil y que aún no se define. Yefrey no tiene fecha, y la sugerencia de CloudOps es pedir una excepción a Francisco Rojas o a Teresa.
+
+Como esto escapa a lo que podemos resolver desde la célula, ¿me ayudas a escalarlo con ellos o con la jefatura de CloudOps para conseguir la excepción o al menos una fecha? Riesgo Operacional pide la evidencia de la baja para cerrar la OY.
+
+Gracias!
